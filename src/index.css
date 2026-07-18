@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Avenir Next", "Century Gothic", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Avenir Next", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+
+  --color-cream: #f4efea;
+  --color-cream-raised: #fbf8f4;
+  --color-terracotta: #b3633f;
+  --color-terracotta-deep: #8f4c30;
+  --color-amber: #fcd172;
+  --color-lavender: #a197a6;
+  --color-ink: #3d3935;
+
+  --radius-shell: 32px;
+  --radius-card: 20px;
+  --radius-input: 16px;
+}
+
+:root {
+  --page-bg: #eae3da;
+  --surface: #f4efea;
+  --surface-raised: #fbf8f4;
+  --text: #3d3935;
+  --text-soft: #706a64;
+  --line: rgba(61, 57, 53, 0.1);
+  --shadow-rgb: 27, 17, 10;
+  --amber: #fcd172;
+  --terracotta: #b3633f;
+  --terracotta-deep: #8f4c30;
+  --lavender: #a197a6;
+  --rain: #8e9aa6;
+
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page-bg: #201c19;
+    --surface: #2b2521;
+    --surface-raised: #332c27;
+    --text: #f1eae2;
+    --text-soft: #b8aea5;
+    --line: rgba(244, 239, 234, 0.09);
+    --shadow-rgb: 0, 0, 0;
+    --amber: #f5c05c;
+    --terracotta: #cb7850;
+    --terracotta-deep: #e39a72;
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --page-bg: #201c19;
+  --surface: #2b2521;
+  --surface-raised: #332c27;
+  --text: #f1eae2;
+  --text-soft: #b8aea5;
+  --line: rgba(244, 239, 234, 0.09);
+  --shadow-rgb: 0, 0, 0;
+  --amber: #f5c05c;
+  --terracotta: #cb7850;
+  --terracotta-deep: #e39a72;
+  color-scheme: dark;
+}
+
+:root[data-theme="light"] {
+  --page-bg: #eae3da;
+  --surface: #f4efea;
+  --surface-raised: #fbf8f4;
+  --text: #3d3935;
+  --text-soft: #706a64;
+  --line: rgba(61, 57, 53, 0.1);
+  --shadow-rgb: 27, 17, 10;
+  --amber: #fcd172;
+  --terracotta: #b3633f;
+  --terracotta-deep: #8f4c30;
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--page-bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  overscroll-behavior-y: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
